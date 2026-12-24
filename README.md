@@ -1,4 +1,4 @@
-![UD 787-10 in the UDAY AIR livery](screenshots/front.jpg)
+![UD 787-10 in the UDAY AIR livery](screenshots/banner.jpg)
 
 # UD 787-10 for Microsoft Flight Simulator 2020
 
